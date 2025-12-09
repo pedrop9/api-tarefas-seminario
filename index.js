@@ -10,8 +10,8 @@ app.use(cors()); // Importante para a Vercel
 
 // --- CONEXÃO COM MONGODB (Requisito B) ---
 mongoose.connect(process.env.MONGO_URI)
-    .then(() => console.log('✅ Conectado ao MongoDB!'))
-    .catch((err) => console.error('❌ Erro ao conectar no MongoDB:', err));
+    .then(() => console.log('Conectado ao MongoDB!'))
+    .catch((err) => console.error('Erro ao conectar no MongoDB:', err));
 
 // --- MODELO DE DADOS (Schema) ---
 const Tarefa = mongoose.model('Tarefa', new mongoose.Schema({
